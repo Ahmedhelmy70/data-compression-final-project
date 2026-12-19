@@ -1,5 +1,6 @@
 """Problem 1: predictive coding + Exp-Golomb (Person 2: encoder)."""
 import numpy as np
+from file_handling import write_bits
 
 PROBLEM = 1
 DATA = "photos"
